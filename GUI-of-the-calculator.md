@@ -1,1 +1,3 @@
-## The GUI of the calculator
+### The main window
+
+![Main window](https://imgur.com/a/fHEEQS6)
